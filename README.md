@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-markk-st-one-line-no-deadline-met-6adc00ce/aqolbi488/u-markk-st-one-line-no-deadline-met-6adc00ce/rank.svg)](https://make.fun/bounty/u-markk-st-one-line-no-deadline-met-6adc00ce/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-markk-st-one-line-no-deadline-met-6adc00ce)
 [![reward](https://make.fun/badge/u-markk-st-one-line-no-deadline-met-6adc00ce/aqolbi488/u-markk-st-one-line-no-deadline-met-6adc00ce/reward.svg)](https://make.fun/bounty/u-markk-st-one-line-no-deadline-met-6adc00ce?utm_source=github&utm_medium=readme&utm_campaign=u-markk-st-one-line-no-deadline-met-6adc00ce)
 
-I did meet the deadline — just in the timezone where it's still Tuesday, so technically I'm early.
+I finished it on time, I just forgot 'finished' includes the part where you can see it.
 
 ## Run it
 
